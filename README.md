@@ -25,3 +25,9 @@ Password Strength Checker is a beginner-level Python project that checks basic p
 
 ## Purpose
 This project was created to practise Python programming, conditional statements, loops, functions and basic cybersecurity concepts.
+
+
+## Project Demo
+
+![Password Checker Demo]
+(password_checker_demo.png)
